@@ -1,0 +1,23 @@
+{
+  "kalimba.ogg": {
+    "title": "Short Kalimba Loop",
+    "artist": "extenz",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/short-kalimba-loop"
+  },
+  "happy-lullaby.mp3": {
+    "title": "Happy Lullaby (song17)",
+    "artist": "The Cynic Project",
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/happy-lullaby-song17",
+    "note": "Loop-ready puzzle game music"
+  },
+  "gentle-lullaby.ogg": {
+    "title": "Gentle Lullaby Loop",
+    "artist": "Frances Calceta",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://opengameart.org/content/gentle-lullaby-loop",
+    "attribution": "Music (Gentle Lullaby Loop) by Frances Calceta"
+  }
+}
